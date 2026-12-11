@@ -18,6 +18,17 @@ A fast, dark-themed scientific calculator and unit converter in one web page. No
 
 Open `index.html` in any browser. That's it.
 
+## Tests
+
+```
+npm install
+npm test
+```
+
+The tests open `index.html` in a simulated browser and check the calculator and converter answers.
+
+On Codemagic, the `codemagic.yaml` workflow **Calculator tests** runs the same tests.
+
 ## Notes
 
 - Very large or very small answers use scientific notation with a capital E (for example `1.5E+15`), so they never mix up with the constant e.

@@ -1,0 +1,12 @@
+{
+  "name": "scientific-calculator-converter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Scientific calculator and unit converter by 𝐂𝓪sΔηⓞשα",
+  "scripts": {
+    "test": "node --test tests/calculator.test.js"
+  },
+  "devDependencies": {
+    "jsdom": "^24.1.3"
+  }
+}
