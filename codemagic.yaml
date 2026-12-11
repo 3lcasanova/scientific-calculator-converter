@@ -1,0 +1,15 @@
+# Codemagic workflow for the Scientific Calculator & Unit Converter by 𝐂𝓪sΔηⓞשα
+# This is a web page, so there is nothing to compile. The workflow checks the
+# page by running the calculator and converter tests in a simulated browser.
+workflows:
+  web-tests:
+    name: Calculator tests
+    instance_type: mac_mini_m2
+    max_build_duration: 10
+    environment:
+      node: 20
+    scripts:
+      - name: Install test tools
+        script: npm ci
+      - name: Run calculator and converter tests
+        script: npm test
